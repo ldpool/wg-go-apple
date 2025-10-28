@@ -1,0 +1,4 @@
+module WGKitGo {
+    header "WGKitGo.h"
+    export *
+}
