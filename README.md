@@ -28,7 +28,7 @@ WGKitGo is a Swift package that wraps the official WireGuard Go implementation i
 Add WGKitGo to your project using Swift Package Manager:
 
 1. In Xcode, go to **File → Add Package Dependencies**
-2. Enter the repository URL: `https://github.com/cheskapac/wg-go-apple`
+2. Enter the repository URL: `https://github.com/ldpool/wg-go-apple`
 3. Select the version you want to use
 4. Add the package to your target
 
@@ -36,7 +36,7 @@ Alternatively, add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/cheskapac/wg-go-apple", from: "0.0.20250903")
+    .package(url: "https://github.com/ldpool/wg-go-apple", from: "0.0.20251028")
 ]
 ```
 
@@ -72,7 +72,7 @@ If you need to build the XCFramework yourself:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/cheskapac/wg-go-apple.git
+git clone https://github.com/ldpool/wg-go-apple.git
 cd wg-go-apple
 ```
 
@@ -136,7 +136,7 @@ The package consists of several key components:
 
 ## Version Information
 
-Current version: `0.0.20250903`
+Current version: `0.0.20251028`
 
 The version follows the format `MAJOR.MINOR.YYYYMMDD` where the date represents the build date.
 
